@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+/* HERO */
+.creative-hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.creative-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.creative-hero p {
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: white;
+  color: #203a43;
+}
+
+/* CARDS */
+.creative-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 50px;
+}
+
+.creative-card {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.creative-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.creative-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #ffd369;
+  text-decoration: none;
+}
+
+/* GALLERY */
+.gallery {
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.gallery h2 {
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+.creative-btn {
+  background: #1db954;   /* green */
+  color: white;
+  border-radius: 30px;
+}
+
+.creative-btn:hover {
+  background: #17a44a;   /* darker green */
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(29, 185, 84, 0.6);
+}
+.creative-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 40px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-transform: uppercase;
+
+  color: #1f7a4d;
+  background: transparent;
+  border: 2px solid #1f7a4d;
+  border-radius: 50px;
+
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+/* Gradient reveal on hover */
+.creative-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #1f7a4d, #0f9b0f);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+  z-index: -1;
+}
+
+.creative-btn:hover::before {
+  transform: scaleX(1);
+}
+
+.creative-btn:hover {
+  color: white;
+  box-shadow: 0 10px 30px rgba(31,122,77,0.4);
+  transform: translateY(-3px);
+}

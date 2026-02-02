@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .hero { animation: fadeIn 1.5s ease-in-out; }
+    .profile-img { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .profile-img:hover { transform: scale(1.05); box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+    .btn { transition: all 0.3s ease; }
+    .btn:hover { background:#1e3c72; color:white; transform: translateY(-3px); }
+    .project-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .project-card:hover { transform: translateY(-8px); box-shadow:0 15px 30px rgba(0,0,0,0.2); }
+    @keyframes fadeIn { from { opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+  </style>
+
+
+</head>
+
+  <script>
+  function openCert(title, imgSrc) {
+    document.getElementById("certTitle").innerText = title + " Certificate";
+    document.getElementById("certImage").src = imgSrc;
+    document.getElementById("certModal").style.display = "block";
+  }
+
+  function closeCert() {
+    document.getElementById("certModal").style.display = "none";
+  }
+
+  // Close modal when clicking outside
+  window.onclick = function(event) {
+    const modal = document.getElementById("certModal");
+    if (event.target === modal) {
+      modal.style.display = "none";
+    }
+  };
+
+  document.addEventListener("keydown", function(e) {
+  if (e.key === "Escape") {
+    closeCert();
+  }
+});
+</script>
+
+
+<body>
+
+<!-- Certificate Modal -->
+<div id="certModal" class="modal">
+  <div class="modal-box">
+    <span class="close" onclick="closeCert()">&times;</span>
+    <h3 id="certTitle"></h3>
+    <img id="certImage" class="modal-img" alt="Certificate Preview" />
+  </div>
+</div>
+
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <span class="logo">PORTFOLIO</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="profile">
+      <img src="images/profile.png.jpg" alt="Avinash Bhemarapu" class="profile-img" />
+    </div>
+
+      <h1>Avinash Bhemarapu</h1>
+      <p>Electronics & Communication Engineer | Embedded Systems | Frontend Developer| Aspiring Creative designer</p>
+      <a href="#contact" class="btn">Contact Me</a>
+      
+
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am <strong>Avinash Bhemarapu</strong>, an Electronics and Communication Engineering graduate with strong interest in embedded systems, automation, and software technologies. I aim to pursue a Master’s degree and build solutions that combine hardware and software to solve real-world problems.
+    </p>
+  </section>
+
+  <section id="skills" class="section">
+  <h2>Skills & Certificates</h2>
+
+  <div class="skills-grid">
+    <button class="skill-btn" onclick="openCert('Python','images/BHEMARAPU-AVINASH-Participant-Certificate (8)_page-0001.jpg')">Python</button>
+    <button class="skill-btn" onclick="openCert('HTML','images/html.jpg')">HTML</button>
+    <button class="skill-btn" onclick="openCert('SQL','images/sqlcert.jpg')">SQL</button>
+    <button class="skill-btn" onclick="openCert('Embedded Systems','images/embedded.jpg')">Embedded Systems</button>
+    <button class="skill-btn" onclick="openCert('CSS','images/css.jpg')">CSS</button>
+     <button class="skill-btn" onclick="openCert('aurdino','   images/aurdino cert.jpg ')">Aurdino</button>
+     <button class="skill-btn" onclick="openCert('UI','   images/a ')">UI</button>
+  </div>
+</section>
+
+
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Color Sorting Sensor-Based Optical Sorting Machine</h3>
+      <p>
+        Designed and developed an automated optical sorting machine using color sensors to precisely identify and sort objects based on color, improving efficiency and accuracy in sorting processes.
+      </p>
+      
+
+    </div>
+
+       
+
+    <div class="project-card" style="margin-top:20px;">
+      <h3>Flood Monitoring and Warning System (NRF Module)</h3>
+      <p>
+        Developed a flood monitoring, weather detection, and early warning system using the NRF24L01 wireless module for real-time communication to enhance flood management and safety.
+      </p>
+      <div>
+
+        <br/>
+
+
+      </div>
+      <a href="projects.html#project" class="btn">View Projects overview</a>
+    </div>
+
+  </section>
+
+  <section id="creative" class="section creative-section">
+  <h2>Creative Lookout</h2>
+
+  <p class="creative-intro">
+    This section highlights my creative interests beyond core engineering,
+    including visual design, technical illustrations, and experimental ideas.
+  </p>
+
+  <div class="creative-grid">
+    <div class="creative-card">Creative Photography</div>
+    <div class="creative-card">Technical Illustrations</div>
+    <div class="creative-card">UI / Web Experiments</div>
+    <div class="creative-card">Concept Designs</div>
+  </div>
+
+  <a href="creative.html" class="creative-btn">
+   explore more (coming soon)
+</a>
+
+</section>
+
+
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <p><strong>B.Tech – Electronics & Communication Engineering</strong><br>
+      CMR Engineering College, Kandlakoya (2025) – CGPA: 7.5
+    </p>
+    <p><strong>Intermediate (MPC)</strong><br>
+      Narayana Junior College, Hyderabad (2021) – 94.4%
+    </p>
+    <p><strong>SSC</strong><br>
+      Good Morning High School, Bhupalpally (2019) – CGPA: 8.5
+    </p>
+  </section>
+
+  <section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Email: avinashbhemarapu@gmail.com</p>
+  <p>Phone: +91 8520089839</p>
+  <p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/in/avinash-bhemarapu-158844297" target="_blank">
+      linkedin.com/in/avinash-bhemarapu
+    </a>
+  </p>
+
+  <h2 style="margin-top:40px;">Get in Touch</h2>
+
+  <form
+    class="contact-form"
+    action="https://formspree.io/f/xkowladw"
+    method="POST"
+  >
+    <input type="text" name="name" placeholder="Your Name" required />
+
+    <input type="email" name="email" placeholder="Your Email" required />
+
+    <input type="text" name="subject" placeholder="Subject" />
+
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+  <footer>
+    <p>© 2026 Avinash Bhemarapu | Portfolio </p>
+  </footer>
+
+  <script>
+  function openCert(title, imgSrc) {
+    document.getElementById("certTitle").innerText = title + " Certificate";
+    document.getElementById("certImage").src = imgSrc;
+    document.getElementById("certModal").style.display = "block";
+  }
+
+  function closeCert() {
+    document.getElementById("certModal").style.display = "none";
+  }
+
+  window.onclick = function(event) {
+    const modal = document.getElementById("certModal");
+    if (event.target === modal) {
+      modal.style.display = "none";
+    }
+  };
+</script>
+
+
+</body>
+</html>
